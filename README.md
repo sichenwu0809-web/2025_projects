@@ -1,3 +1,1 @@
-created by sichen
-python
-智能客服系统（LLM + RAG）
+智能客服系统（LLM + RAG）（Python based）
